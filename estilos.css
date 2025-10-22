@@ -1,0 +1,53 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+form {
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px 25px;
+}
+
+h1 {
+    text-align: center;
+    color: darkcyan;
+    margin-top: 20px;
+}
+
+h3 {
+    color: darkcyan;
+    border-bottom: 2px solid darkcyan;
+    padding-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+button {
+    background-color: darkcyan;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    border: 1px solid white;
+    border-radius: 8px;
+}
